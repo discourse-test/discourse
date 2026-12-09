@@ -139,7 +139,7 @@
     "sinon": "^21.0.0",
     "source-map": "^0.7.6",
     "terser": "^5.43.1",
-    "testem": "^3.16.0",
+    "testem": "^3.21.5",
     "truth-helpers": "workspace:1.0.0",
     "util": "^0.12.5",
     "virtual-dom": "^2.1.1",
