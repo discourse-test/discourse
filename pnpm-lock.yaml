@@ -807,8 +807,8 @@ importers:
         specifier: ^4.1.0
         version: 4.1.0
       js-yaml:
-        specifier: ^5.5.0
-        version: 5.5.0
+        specifier: ^5.6.0
+        version: 5.6.0
       message-bus-client:
         specifier: ^5.1.0
         version: 5.1.0
@@ -5793,8 +5793,8 @@ packages:
     resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
 
-  js-yaml@5.5.0:
-    resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+  js-yaml@5.6.0:
+    resolution: {integrity: sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==}
     hasBin: true
 
   js2xmlparser@4.0.2:
@@ -14169,7 +14169,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.5.0:
+  js-yaml@5.6.0:
     dependencies:
       argparse: 3.0.3
 
@@ -16372,7 +16372,7 @@ snapshots:
       express: 5.3.0(supports-color@10.2.2)
       glob: 13.0.7
       httpxy: 0.5.5
-      js-yaml: 5.5.0
+      js-yaml: 5.6.0
       lodash: 4.18.1
       minimatch: 10.2.6
       mustache: 4.2.0
