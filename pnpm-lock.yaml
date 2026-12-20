@@ -780,8 +780,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
       ember-cli:
-        specifier: ~7.4.0
-        version: 7.4.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@10.2.2)(underscore@1.13.8)
+        specifier: ~7.5.0
+        version: 7.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@10.2.2)(underscore@1.13.8)
       ember-cli-deprecation-workflow:
         specifier: ^4.0.1
         version: 4.0.1(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
@@ -2120,14 +2120,14 @@ packages:
   '@ember-tooling/blueprint-model@0.7.1':
     resolution: {integrity: sha512-UqibAm7MWkSNdAnBfq2i36jaQpUjCvhdcRFiT+oWWXer5WgaoYFVJ+kHs5Ux2i42kCWjsztercepOEm+BhOyQw==}
 
-  '@ember-tooling/classic-build-addon-blueprint@7.4.0':
-    resolution: {integrity: sha512-dEIz+/OIQeFCyOFS9knfY2izkfMuo+Gnw9YQ14jKHqX1phC05yWxvh/EJhNX9YaEnGPY7nuVjfpCg+Ykv9MBVg==}
+  '@ember-tooling/classic-build-addon-blueprint@7.5.0':
+    resolution: {integrity: sha512-cEvs6YKdd1kxhECYiR7SOJprE0ZibAhy/AN/yvNJlZZBDfCpwTGDzxv3a2VQulwx3uUn8UCqvIvP0AaO0tPCnw==}
 
-  '@ember-tooling/classic-build-app-blueprint@7.4.0':
-    resolution: {integrity: sha512-qe+dlF4gJE0Dk/MS4aEUjauAG7hT7+qev6lPES4V+0tUFFKn0+GGWAN4Lx/QtNJ8HhFBjz/juSxVvVJnH07QSA==}
+  '@ember-tooling/classic-build-app-blueprint@7.5.0':
+    resolution: {integrity: sha512-0Z4UQitHiWN/oD5jEMzDINyZzH8dcZuKwE4WZfABzIwdiq0qppULYDuhayLsztRukzXlWH7Ut44nBAfwRrj2cg==}
 
-  '@ember/app-blueprint@7.4.1':
-    resolution: {integrity: sha512-wwEdPUuCb9j1CsfWynWG7RGMxOfaCbC8KVjJyvcDY+EeDC2JcSFtE5ftJlSInv8fv4M0SjZYacGG7oJK3cLXYw==}
+  '@ember/app-blueprint@7.5.1':
+    resolution: {integrity: sha512-CkkTdaJUYROBlL+fw+RTcxGVSigGWVziMU13iL/lTa5cO4yFe2CfY3mc0WwzP6CFMnKvy4ZqvSgmwh/mp+FF3Q==}
 
   '@ember/edition-utils@1.2.0':
     resolution: {integrity: sha512-VmVq/8saCaPdesQmftPqbFtxJWrzxNGSQ+e8x8LLe3Hjm36pJ04Q8LeORGZkAeOhldoUX9seLGmSaHeXkIqoog==}
@@ -3953,8 +3953,8 @@ packages:
     resolution: {integrity: sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==}
     engines: {node: '>=18'}
 
-  ci-info@4.4.0:
-    resolution: {integrity: sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==}
+  ci-info@4.5.0:
+    resolution: {integrity: sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==}
     engines: {node: '>=8'}
 
   clean-base-url@1.0.0:
@@ -4539,8 +4539,8 @@ packages:
     resolution: {integrity: sha512-rk7GY+FmLn/2e22HsZs0Ycrz8HQ1W3Fv+2TFOuEFW9optnDXDgkntPBIl6gact/LHsfBM5RKbM3dHsIIeLgl0Q==}
     engines: {node: 10.* || >= 12.*}
 
-  ember-cli@7.4.0:
-    resolution: {integrity: sha512-jTZtUvft2zytEosy0mb0hOead7W4UZ6TcWuHR0hrvI/XHG847qcqKPFGzpUZ+PH712wjTkE1l6T7v6w6UR8GQQ==}
+  ember-cli@7.5.0:
+    resolution: {integrity: sha512-YqF30YpCT4ke6Ad1TDY4wWookKaIIOYlkF8Ic74/0RKZYJT+yQR5oMCoX85Mos0XAC4NLyiYOZYX92CEFSkezQ==}
     engines: {node: '>= 22.22.0'}
     hasBin: true
 
@@ -9609,7 +9609,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@ember-tooling/classic-build-addon-blueprint@7.4.0(supports-color@10.2.2)':
+  '@ember-tooling/classic-build-addon-blueprint@7.5.0(supports-color@10.2.2)':
     dependencies:
       '@ember-tooling/blueprint-model': 0.7.1(supports-color@10.2.2)
       chalk: 5.6.2
@@ -9623,7 +9623,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@ember-tooling/classic-build-app-blueprint@7.4.0(supports-color@10.2.2)':
+  '@ember-tooling/classic-build-app-blueprint@7.5.0(supports-color@10.2.2)':
     dependencies:
       '@ember-tooling/blueprint-model': 0.7.1(supports-color@10.2.2)
       chalk: 5.6.2
@@ -9631,7 +9631,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@ember/app-blueprint@7.4.1':
+  '@ember/app-blueprint@7.5.1':
     dependencies:
       ejs: 3.1.10
       ember-cli-string-utils: 1.1.0
@@ -11961,7 +11961,7 @@ snapshots:
 
   chownr@3.0.0: {}
 
-  ci-info@4.4.0: {}
+  ci-info@4.5.0: {}
 
   clean-base-url@1.0.0: {}
 
@@ -12484,13 +12484,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-cli@7.4.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@10.2.2)(underscore@1.13.8):
+  ember-cli@7.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@10.2.2)(underscore@1.13.8):
     dependencies:
       '@ember-tooling/blueprint-blueprint': 0.3.0
       '@ember-tooling/blueprint-model': 0.7.1(supports-color@10.2.2)
-      '@ember-tooling/classic-build-addon-blueprint': 7.4.0(supports-color@10.2.2)
-      '@ember-tooling/classic-build-app-blueprint': 7.4.0(supports-color@10.2.2)
-      '@ember/app-blueprint': 7.4.1
+      '@ember-tooling/classic-build-addon-blueprint': 7.5.0(supports-color@10.2.2)
+      '@ember-tooling/classic-build-app-blueprint': 7.5.0(supports-color@10.2.2)
+      '@ember/app-blueprint': 7.5.1
       '@pnpm/find-workspace-dir': 1000.1.5
       babel-remove-types: 2.0.0(supports-color@10.2.2)
       broccoli: 4.0.0(supports-color@10.2.2)
@@ -12508,7 +12508,7 @@ snapshots:
       calculate-cache-key-for-tree: 2.0.0
       capture-exit: 2.0.0
       chalk: 5.6.2
-      ci-info: 4.4.0
+      ci-info: 4.5.0
       clean-base-url: 1.0.0
       compression: 1.8.2(supports-color@10.2.2)
       configstore: 8.0.0
