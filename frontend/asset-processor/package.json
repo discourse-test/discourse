@@ -26,7 +26,7 @@
     "discourse": "workspace:0.0.0",
     "ember-source": "~7.3.0",
     "fastestsmallesttextencoderdecoder": "^1.0.22",
-    "magic-string": "^1.4.5",
+    "magic-string": "^1.5.3",
     "path-browserify": "^1.0.1",
     "polyfill-crypto.getrandomvalues": "^1.0.0",
     "postcss": "^8.5.33",
