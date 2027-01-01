@@ -513,14 +513,14 @@ importers:
         specifier: ^1.45.2
         version: 1.45.2
       chart.js:
-        specifier: 4.6.2
-        version: 4.6.2
+        specifier: 4.6.4
+        version: 4.6.4
       chartjs-adapter-moment:
         specifier: ^1.0.1
-        version: 1.0.1(chart.js@4.6.2)(moment@2.31.0)
+        version: 1.0.1(chart.js@4.6.4)(moment@2.31.0)
       chartjs-plugin-datalabels:
         specifier: 2.2.0
-        version: 2.2.0(chart.js@4.6.2)
+        version: 2.2.0(chart.js@4.6.4)
       codemirror:
         specifier: ^6.0.2
         version: 6.0.2
@@ -3919,8 +3919,8 @@ packages:
     resolution: {integrity: sha512-wqW3VdPnlSWT4eRiYX+hcs+C6ViBPUWk1qTCd+37qw9kEm/a5n2qcyQDMBWvSYKN/ctqZzeXNQaeBjOetJJUkw==}
     deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
-  chart.js@4.6.2:
-    resolution: {integrity: sha512-xachB+pPHjp0syJi7llUBA1w3kMYl6NF3o7eVrvjnWCT+IB2zMaF2pX5UYDiwbbfsioFEIRnAjreNOMsGj5TIA==}
+  chart.js@4.6.4:
+    resolution: {integrity: sha512-gY/VvLgTTN1lLn3CPDjkaNp3SGj8rYbE0mQy3DAGJO4Gi8wyRz3045j8srUntjZpJCwErHBJ/bww1X9OGnZdAQ==}
     engines: {pnpm: '>=12'}
 
   chartjs-adapter-moment@1.0.1:
@@ -11920,18 +11920,18 @@ snapshots:
     dependencies:
       inherits: 2.0.4
 
-  chart.js@4.6.2:
+  chart.js@4.6.4:
     dependencies:
       '@kurkle/color': 0.6.6
 
-  chartjs-adapter-moment@1.0.1(chart.js@4.6.2)(moment@2.31.0):
+  chartjs-adapter-moment@1.0.1(chart.js@4.6.4)(moment@2.31.0):
     dependencies:
-      chart.js: 4.6.2
+      chart.js: 4.6.4
       moment: 2.31.0
 
-  chartjs-plugin-datalabels@2.2.0(chart.js@4.6.2):
+  chartjs-plugin-datalabels@2.2.0(chart.js@4.6.4):
     dependencies:
-      chart.js: 4.6.2
+      chart.js: 4.6.4
 
   chokidar@5.0.0:
     dependencies:
